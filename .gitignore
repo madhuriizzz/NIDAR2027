@@ -22,3 +22,10 @@ datasets/
 # Secrets
 .env
 *.pem
+__pycache__/
+*.pyc
+*.tlog
+*.tlog.raw
+*.bak
+venv*/
+logs/
