@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+# ROS 2 build output
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+# Logs, recordings, big files (keep datasets and models OUT of git)
+logs/
+*.bag
+*.db3
+*.mcap
+*.pt
+*.onnx
+*.hef
+datasets/
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+# Secrets
+.env
+*.pem
