@@ -29,3 +29,12 @@ __pycache__/
 *.bak
 venv*/
 logs/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+*.old
+
+*.old
+*.old[0-9]*
+*.bak
