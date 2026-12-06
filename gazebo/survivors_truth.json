@@ -1,0 +1,105 @@
+{
+  "frame": "origin = launch pad centre, x east, y north, metres",
+  "field": {
+    "e0": -200.0,
+    "e1": 200.0,
+    "n0": -13.0,
+    "n1": 237.0
+  },
+  "survivors": [
+    {
+      "id": 1,
+      "east": -152,
+      "north": 177
+    },
+    {
+      "id": 2,
+      "east": -90,
+      "north": 158
+    },
+    {
+      "id": 3,
+      "east": -20,
+      "north": 137
+    },
+    {
+      "id": 4,
+      "east": 40,
+      "north": 193
+    },
+    {
+      "id": 5,
+      "east": 100,
+      "north": 177
+    },
+    {
+      "id": 6,
+      "east": 160,
+      "north": 147
+    },
+    {
+      "id": 7,
+      "east": -130,
+      "north": 82
+    },
+    {
+      "id": 8,
+      "east": -11,
+      "north": 87
+    },
+    {
+      "id": 9,
+      "east": 74,
+      "north": 47
+    },
+    {
+      "id": 10,
+      "east": 165,
+      "north": 17
+    }
+  ],
+  "obstacles": [
+    {
+      "east": -46,
+      "north": 137,
+      "size_east": 13,
+      "size_north": 8,
+      "height": 6
+    },
+    {
+      "east": -10,
+      "north": 116,
+      "size_east": 17,
+      "size_north": 10,
+      "height": 8
+    },
+    {
+      "east": -132,
+      "north": 96,
+      "size_east": 15,
+      "size_north": 9,
+      "height": 5
+    },
+    {
+      "east": 33,
+      "north": 72,
+      "size_east": 11,
+      "size_north": 14,
+      "height": 6
+    },
+    {
+      "east": -118,
+      "north": 64,
+      "size_east": 9,
+      "size_north": 9,
+      "height": 4
+    },
+    {
+      "east": -82,
+      "north": 65,
+      "size_east": 12,
+      "size_north": 12,
+      "height": 5
+    }
+  ]
+}
